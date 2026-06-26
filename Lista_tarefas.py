@@ -50,7 +50,7 @@ while True:
     elif escolha == "2":
         listar_tarefas()
     elif escolha == "3":
-        concluir_tarefa
+        concluir_tarefa()
     elif escolha == "4":
         remover_tarefa()
     elif escolha == "5":
